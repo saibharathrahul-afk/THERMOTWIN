@@ -28,7 +28,7 @@ Calibration/tuning engines cannot influence scaler statistics or exact-constant 
 
 [Open the static analysis report](../reports/day1/index.html). Three figures generated and visually inspected: lifetime/variation overview, four retrospective sensor trends with observed 10–90% bands, and Spearman correlations. All EDA uses only the 60 fit engines. Late-cycle cohorts shrink; observed bands are not RUL uncertainty. Pooled correlations describe shared trends, not causal diagnosis. Sensor units remain unverified.
 
-Standalone pipeline completed in **6.428 seconds**, Windows 10 build 22631 / Python 3.11.9. This includes validation, preprocessing, CSV export and figures; it is not an isolated import or inference benchmark. Source/package/feature/figure hashes are retained.
+Final reviewed pipeline completed in **10.716 seconds**, Windows 10 build 22631 / Python 3.11.9 (earlier run: 6.428s). This includes validation, preprocessing, CSV export and figures; it is not an isolated import or inference benchmark. Source/package/feature/figure hashes are retained. Full-split manifests contain structural quality/provenance only; their generic sensor descriptive fields were removed during final review so published sensor EDA is fit-only.
 
 ## Test results and reproducibility
 
@@ -36,7 +36,7 @@ Standalone pipeline completed in **6.428 seconds**, Windows 10 build 22631 / Pyt
 .venv\Scripts\python -m pytest tests -q --fd001-root=data/raw/cmapss/FD001 --junitxml=artifacts/day1-tests.xml
 ```
 
-**61 passed in 13.35s**, no skips. pip check: no broken requirements. End-to-end test regenerated real-file features in a temporary directory; CSV hashes match the retained report. [Actual per-test evidence](../evidence/day1/test_results.json) records cases, timings and command. Dependency snapshot refreshed. Tests never use the network.
+**61 passed in 24.22s**, no skips, after the final report-scope correction (previous run: 61 passed in 13.35s). pip check: no broken requirements. End-to-end test regenerated real-file features in a temporary directory; CSV hashes match the retained report. [Actual per-test evidence](../evidence/day1/test_results.json) records latest cases, timings and command. Dependency snapshot refreshed. Tests never use the network.
 
 `.venv\Scripts\python scripts/check_day1_artifacts.py` also passed: 20 Markdown files with no missing links, matching retained source/figure hashes and existing HTML assets. Git whitespace check passed and raw/feature/cache ignore rules verified.
 
@@ -46,7 +46,7 @@ First analysis emitted a denied global Matplotlib font-cache write warning but s
 
 Data milestone **0b9f63e**, pushed with preserved 9d88cd7/e48b9ec history to the new [public repository](https://github.com/saibharathrahul-afk/THERMOTWIN), authorized by the Day 1 instruction. Existing Git credential manager verified the correct account; no credentials printed or saved. No unrelated repository modified.
 
-Analysis/report commit and verified push receipt are recorded in [PUBLICATION.md](../evidence/day1/PUBLICATION.md) after those actions occur, avoiding fabricated/self-referential hashes. Raw data, feature arrays, credentials, virtualenv and caches remain excluded.
+Analysis/report milestone **8f2b6f1** was pushed and its full remote hash verified. [PUBLICATION.md](../evidence/day1/PUBLICATION.md) records the observed checkpoint and final review correction; the accompanying closeout commit is verified after push without fabricating its own hash inside itself. Raw data, feature arrays, credentials, virtualenv and caches remain excluded.
 
 ## Acceptance and remaining blockers
 

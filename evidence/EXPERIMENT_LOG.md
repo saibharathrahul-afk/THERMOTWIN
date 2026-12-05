@@ -55,3 +55,7 @@ Artifact checks: an inline PowerShell/Python check exited 1 without diagnostics;
 ## DAY1-PUBLISH — completed steps
 
 Created public saibharathrahul-afk/THERMOTWIN after authenticated account check; API confirmed newly created, empty repository. Configured origin for this target and successfully pushed main with preserved 9d88cd7/e48b9ec and data milestone 0b9f63e. No existing repository modified. Final report/evidence commit IDs and remote verification follow in evidence/day1/PUBLICATION.md after actual publication.
+
+Analysis/report commit 8f2b6f1 was successfully pushed. git ls-remote confirmed exact full local/remote hash match; receipt at evidence/day1/remote_verification.json. Final review found full-split generic manifests contained sensor descriptive fields even though plots and preprocessing were fit-only. Removed sensor_summary/constant_sensors from full-split report manifests, added regression assertions, regenerated pipeline in 10.716s and reran tests. No predictive fitting/tuning occurred; feature CSV hashes remain unchanged. Artifact/source hash checker passed after regeneration. Final closeout publication is checked after its actual commit/push.
+
+Reviewed final suite: **61 passed in 24.22s**, no failures/skips, same full-suite command with actual FD001 root and JUnit output. Updated machine-readable test evidence from this latest XML; prior timings above remain historical. No code changed after this suite; closeout only updates reports/evidence/publication records.

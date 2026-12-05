@@ -18,6 +18,9 @@ def test_real_end_to_end_analysis_and_feature_reproducibility(fd001_root, tmp_pa
     assert summary["train"]["rows"] == 20631
     assert summary["test"]["rows"] == 13096
     assert summary["feature_count"] == 45
+    for split in ("train", "test"):
+        assert "sensor_summary" not in summary[split]
+        assert "constant_sensors" not in summary[split]
     assert summary["rul_validation"]["test_endpoint_count"] == 100
     assert len(summary["partition"]["fit"]) == 60
     assert "tuning/calibration/test" in summary["eda_scope"]

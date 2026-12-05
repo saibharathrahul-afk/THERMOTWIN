@@ -1,7 +1,7 @@
 {
-  "recorded_at": "2026-12-05T16:10:56.210508+00:00",
+  "recorded_at": "2026-12-05T16:15:21.550303+00:00",
   "command": ".venv/Scripts/python -m pytest tests -q --fd001-root=data/raw/cmapss/FD001 --junitxml=artifacts/day1-tests.xml",
-  "result": "61 passed in 13.35s",
+  "result": "61 passed in 24.22s",
   "tests": 61,
   "failures": 0,
   "skips": 0,
@@ -9,265 +9,265 @@
     {
       "class": "tests.test_cmapss",
       "name": "test_schema_provenance_and_quality",
-      "seconds": 0.061,
+      "seconds": 0.079,
       "status": "passed"
     },
     {
       "class": "tests.test_cmapss",
       "name": "test_raw_and_capped_targets_are_separate",
-      "seconds": 0.025,
+      "seconds": 0.036,
       "status": "passed"
     },
     {
       "class": "tests.test_cmapss",
       "name": "test_test_data_cannot_generate_training_targets_or_partitions",
-      "seconds": 0.02,
-      "status": "passed"
-    },
-    {
-      "class": "tests.test_cmapss",
-      "name": "test_training_and_test_ids_have_different_namespaces",
-      "seconds": 0.022,
-      "status": "passed"
-    },
-    {
-      "class": "tests.test_cmapss",
-      "name": "test_invalid_target_cap[0]",
-      "seconds": 0.018,
-      "status": "passed"
-    },
-    {
-      "class": "tests.test_cmapss",
-      "name": "test_invalid_target_cap[-1]",
-      "seconds": 0.017,
-      "status": "passed"
-    },
-    {
-      "class": "tests.test_cmapss",
-      "name": "test_invalid_target_cap[1.5]",
-      "seconds": 0.02,
-      "status": "passed"
-    },
-    {
-      "class": "tests.test_cmapss",
-      "name": "test_invalid_target_cap[True]",
-      "seconds": 0.019,
-      "status": "passed"
-    },
-    {
-      "class": "tests.test_cmapss",
-      "name": "test_malformed_input_rejected[-no telemetry]",
-      "seconds": 0.003,
-      "status": "passed"
-    },
-    {
-      "class": "tests.test_cmapss",
-      "name": "test_malformed_input_rejected[1 1 0-26 fields]",
-      "seconds": 0.004,
-      "status": "passed"
-    },
-    {
-      "class": "tests.test_cmapss",
-      "name": "test_malformed_input_rejected[1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-26 fields]",
-      "seconds": 0.004,
-      "status": "passed"
-    },
-    {
-      "class": "tests.test_cmapss",
-      "name": "test_malformed_input_rejected[1 1 invalid 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-nonnumeric]",
-      "seconds": 0.005,
-      "status": "passed"
-    },
-    {
-      "class": "tests.test_cmapss",
-      "name": "test_malformed_input_rejected[1 1 nan 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-nonfinite]",
-      "seconds": 0.004,
-      "status": "passed"
-    },
-    {
-      "class": "tests.test_cmapss",
-      "name": "test_malformed_input_rejected[1 1 inf 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-nonfinite]",
-      "seconds": 0.007,
-      "status": "passed"
-    },
-    {
-      "class": "tests.test_cmapss",
-      "name": "test_malformed_input_rejected[1.5 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-integers]",
       "seconds": 0.033,
       "status": "passed"
     },
     {
       "class": "tests.test_cmapss",
-      "name": "test_malformed_input_rejected[0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-integers]",
-      "seconds": 0.006,
+      "name": "test_training_and_test_ids_have_different_namespaces",
+      "seconds": 0.037,
       "status": "passed"
     },
     {
       "class": "tests.test_cmapss",
-      "name": "test_malformed_input_rejected[2147483648 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-integers]",
-      "seconds": 0.004,
+      "name": "test_invalid_target_cap[0]",
+      "seconds": 0.032,
       "status": "passed"
     },
     {
       "class": "tests.test_cmapss",
-      "name": "test_malformed_input_rejected[1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-integers]",
-      "seconds": 0.004,
+      "name": "test_invalid_target_cap[-1]",
+      "seconds": 0.033,
       "status": "passed"
     },
     {
       "class": "tests.test_cmapss",
-      "name": "test_malformed_input_rejected[1 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-expected cycle 1]",
+      "name": "test_invalid_target_cap[1.5]",
+      "seconds": 0.034,
+      "status": "passed"
+    },
+    {
+      "class": "tests.test_cmapss",
+      "name": "test_invalid_target_cap[True]",
+      "seconds": 0.032,
+      "status": "passed"
+    },
+    {
+      "class": "tests.test_cmapss",
+      "name": "test_malformed_input_rejected[-no telemetry]",
       "seconds": 0.005,
       "status": "passed"
     },
     {
       "class": "tests.test_cmapss",
-      "name": "test_duplicate_missing_and_reversed_cycles[cycles0]",
-      "seconds": 0.005,
+      "name": "test_malformed_input_rejected[1 1 0-26 fields]",
+      "seconds": 0.007,
       "status": "passed"
     },
     {
       "class": "tests.test_cmapss",
-      "name": "test_duplicate_missing_and_reversed_cycles[cycles1]",
-      "seconds": 0.005,
+      "name": "test_malformed_input_rejected[1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-26 fields]",
+      "seconds": 0.007,
       "status": "passed"
     },
     {
       "class": "tests.test_cmapss",
-      "name": "test_duplicate_missing_and_reversed_cycles[cycles2]",
-      "seconds": 0.005,
-      "status": "passed"
-    },
-    {
-      "class": "tests.test_cmapss",
-      "name": "test_interleaved_engines_and_blank_lines_allowed",
+      "name": "test_malformed_input_rejected[1 1 invalid 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-nonnumeric]",
       "seconds": 0.01,
       "status": "passed"
     },
     {
       "class": "tests.test_cmapss",
+      "name": "test_malformed_input_rejected[1 1 nan 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-nonfinite]",
+      "seconds": 0.008,
+      "status": "passed"
+    },
+    {
+      "class": "tests.test_cmapss",
+      "name": "test_malformed_input_rejected[1 1 inf 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-nonfinite]",
+      "seconds": 0.009,
+      "status": "passed"
+    },
+    {
+      "class": "tests.test_cmapss",
+      "name": "test_malformed_input_rejected[1.5 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-integers]",
+      "seconds": 0.03,
+      "status": "passed"
+    },
+    {
+      "class": "tests.test_cmapss",
+      "name": "test_malformed_input_rejected[0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-integers]",
+      "seconds": 0.007,
+      "status": "passed"
+    },
+    {
+      "class": "tests.test_cmapss",
+      "name": "test_malformed_input_rejected[2147483648 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-integers]",
+      "seconds": 0.007,
+      "status": "passed"
+    },
+    {
+      "class": "tests.test_cmapss",
+      "name": "test_malformed_input_rejected[1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-integers]",
+      "seconds": 0.007,
+      "status": "passed"
+    },
+    {
+      "class": "tests.test_cmapss",
+      "name": "test_malformed_input_rejected[1 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-expected cycle 1]",
+      "seconds": 0.009,
+      "status": "passed"
+    },
+    {
+      "class": "tests.test_cmapss",
+      "name": "test_duplicate_missing_and_reversed_cycles[cycles0]",
+      "seconds": 0.008,
+      "status": "passed"
+    },
+    {
+      "class": "tests.test_cmapss",
+      "name": "test_duplicate_missing_and_reversed_cycles[cycles1]",
+      "seconds": 0.007,
+      "status": "passed"
+    },
+    {
+      "class": "tests.test_cmapss",
+      "name": "test_duplicate_missing_and_reversed_cycles[cycles2]",
+      "seconds": 0.008,
+      "status": "passed"
+    },
+    {
+      "class": "tests.test_cmapss",
+      "name": "test_interleaved_engines_and_blank_lines_allowed",
+      "seconds": 0.011,
+      "status": "passed"
+    },
+    {
+      "class": "tests.test_cmapss",
       "name": "test_invalid_source_identity[FD005-train]",
-      "seconds": 0.003,
+      "seconds": 0.006,
       "status": "passed"
     },
     {
       "class": "tests.test_cmapss",
       "name": "test_invalid_source_identity[FD001-validation]",
-      "seconds": 0.004,
+      "seconds": 0.006,
       "status": "passed"
     },
     {
       "class": "tests.test_cmapss",
       "name": "test_partition_is_disjoint_complete_and_reproducible",
-      "seconds": 0.019,
+      "seconds": 0.033,
       "status": "passed"
     },
     {
       "class": "tests.test_cmapss",
       "name": "test_partition_invalid_config[kwargs0]",
-      "seconds": 0.018,
+      "seconds": 0.033,
       "status": "passed"
     },
     {
       "class": "tests.test_cmapss",
       "name": "test_partition_invalid_config[kwargs1]",
-      "seconds": 0.02,
+      "seconds": 0.033,
       "status": "passed"
     },
     {
       "class": "tests.test_cmapss",
       "name": "test_partition_invalid_config[kwargs2]",
-      "seconds": 0.018,
+      "seconds": 0.031,
       "status": "passed"
     },
     {
       "class": "tests.test_cmapss",
       "name": "test_partition_invalid_config[kwargs3]",
-      "seconds": 0.019,
+      "seconds": 0.032,
       "status": "passed"
     },
     {
       "class": "tests.test_cmapss",
       "name": "test_partition_invalid_config[kwargs4]",
-      "seconds": 0.019,
+      "seconds": 0.034,
       "status": "passed"
     },
     {
       "class": "tests.test_cmapss",
       "name": "test_partition_invalid_config[kwargs5]",
-      "seconds": 0.019,
+      "seconds": 0.033,
       "status": "passed"
     },
     {
       "class": "tests.test_data_cli",
       "name": "test_cli_manifest_and_no_overwrite",
-      "seconds": 1.95,
+      "seconds": 3.312,
       "status": "passed"
     },
     {
       "class": "tests.test_data_cli",
       "name": "test_cli_missing_input_fails_without_output",
-      "seconds": 0.918,
+      "seconds": 1.64,
       "status": "passed"
     },
     {
       "class": "tests.test_day1_analysis",
       "name": "test_analysis_preserves_existing_outputs",
-      "seconds": 0.003,
+      "seconds": 0.006,
       "status": "passed"
     },
     {
       "class": "tests.test_day1_analysis",
       "name": "test_real_end_to_end_analysis_and_feature_reproducibility",
-      "seconds": 6.028,
+      "seconds": 11.016,
       "status": "passed"
     },
     {
       "class": "tests.test_fd001_integration",
       "name": "test_real_fd001_integrity_targets_and_preprocessing",
-      "seconds": 1.04,
+      "seconds": 1.959,
       "status": "passed"
     },
     {
       "class": "tests.test_labels_acquisition",
       "name": "test_endpoint_alignment",
-      "seconds": 0.023,
+      "seconds": 0.044,
       "status": "passed"
     },
     {
       "class": "tests.test_labels_acquisition",
       "name": "test_bad_endpoint_labels[1\\n]",
-      "seconds": 0.019,
+      "seconds": 0.036,
       "status": "passed"
     },
     {
       "class": "tests.test_labels_acquisition",
       "name": "test_bad_endpoint_labels[nan\\nnan\\nnan\\nnan\\nnan\\nnan\\nnan\\nnan\\nnan\\nnan]",
-      "seconds": 0.051,
+      "seconds": 0.069,
       "status": "passed"
     },
     {
       "class": "tests.test_labels_acquisition",
       "name": "test_bad_endpoint_labels[-1\\n-1\\n-1\\n-1\\n-1\\n-1\\n-1\\n-1\\n-1\\n-1]",
-      "seconds": 0.021,
+      "seconds": 0.048,
       "status": "passed"
     },
     {
       "class": "tests.test_labels_acquisition",
       "name": "test_bad_endpoint_labels[1.5\\n1.5\\n1.5\\n1.5\\n1.5\\n1.5\\n1.5\\n1.5\\n1.5\\n1.5]",
-      "seconds": 0.021,
+      "seconds": 0.039,
       "status": "passed"
     },
     {
       "class": "tests.test_labels_acquisition",
       "name": "test_bad_endpoint_labels[1 2\\n1 2\\n1 2\\n1 2\\n1 2\\n1 2\\n1 2\\n1 2\\n1 2\\n1 2]",
-      "seconds": 0.021,
+      "seconds": 0.06,
       "status": "passed"
     },
     {
       "class": "tests.test_labels_acquisition",
       "name": "test_bad_endpoint_labels[bad\\nbad\\nbad\\nbad\\nbad\\nbad\\nbad\\nbad\\nbad\\nbad]",
-      "seconds": 0.02,
+      "seconds": 0.034,
       "status": "passed"
     },
     {
@@ -291,85 +291,85 @@
     {
       "class": "tests.test_labels_acquisition",
       "name": "test_existing_acquisition_destination_preserved",
-      "seconds": 0.002,
+      "seconds": 0.004,
       "status": "passed"
     },
     {
       "class": "tests.test_preprocessing",
       "name": "test_statistics_and_selection_use_fit_engines_only",
-      "seconds": 0.03,
-      "status": "passed"
-    },
-    {
-      "class": "tests.test_preprocessing",
-      "name": "test_transform_cannot_refit_and_excludes_id_cycle_targets",
-      "seconds": 0.109,
-      "status": "passed"
-    },
-    {
-      "class": "tests.test_preprocessing",
-      "name": "test_future_and_other_engine_changes_cannot_change_earlier_features",
-      "seconds": 0.113,
-      "status": "passed"
-    },
-    {
-      "class": "tests.test_preprocessing",
-      "name": "test_trailing_mean_and_delta_have_independent_hand_expected_values",
-      "seconds": 0.072,
-      "status": "passed"
-    },
-    {
-      "class": "tests.test_preprocessing",
-      "name": "test_invalid_partition_is_rejected[hash]",
-      "seconds": 0.02,
-      "status": "passed"
-    },
-    {
-      "class": "tests.test_preprocessing",
-      "name": "test_invalid_partition_is_rejected[namespace]",
-      "seconds": 0.02,
-      "status": "passed"
-    },
-    {
-      "class": "tests.test_preprocessing",
-      "name": "test_invalid_partition_is_rejected[overlap]",
       "seconds": 0.05,
       "status": "passed"
     },
     {
       "class": "tests.test_preprocessing",
+      "name": "test_transform_cannot_refit_and_excludes_id_cycle_targets",
+      "seconds": 0.206,
+      "status": "passed"
+    },
+    {
+      "class": "tests.test_preprocessing",
+      "name": "test_future_and_other_engine_changes_cannot_change_earlier_features",
+      "seconds": 0.223,
+      "status": "passed"
+    },
+    {
+      "class": "tests.test_preprocessing",
+      "name": "test_trailing_mean_and_delta_have_independent_hand_expected_values",
+      "seconds": 0.122,
+      "status": "passed"
+    },
+    {
+      "class": "tests.test_preprocessing",
+      "name": "test_invalid_partition_is_rejected[hash]",
+      "seconds": 0.033,
+      "status": "passed"
+    },
+    {
+      "class": "tests.test_preprocessing",
+      "name": "test_invalid_partition_is_rejected[namespace]",
+      "seconds": 0.064,
+      "status": "passed"
+    },
+    {
+      "class": "tests.test_preprocessing",
+      "name": "test_invalid_partition_is_rejected[overlap]",
+      "seconds": 0.035,
+      "status": "passed"
+    },
+    {
+      "class": "tests.test_preprocessing",
       "name": "test_invalid_partition_is_rejected[missing]",
-      "seconds": 0.019,
+      "seconds": 0.036,
       "status": "passed"
     },
     {
       "class": "tests.test_preprocessing",
       "name": "test_bad_window[0]",
-      "seconds": 0.019,
+      "seconds": 0.035,
       "status": "passed"
     },
     {
       "class": "tests.test_preprocessing",
       "name": "test_bad_window[True]",
-      "seconds": 0.019,
+      "seconds": 0.059,
       "status": "passed"
     },
     {
       "class": "tests.test_preprocessing",
       "name": "test_bad_window[1.5]",
-      "seconds": 0.019,
+      "seconds": 0.034,
       "status": "passed"
     },
     {
       "class": "tests.test_preprocessing",
       "name": "test_missing_data_fails_instead_of_silent_imputation",
-      "seconds": 0.024,
+      "seconds": 0.044,
       "status": "passed"
     },
     {
       "class": "tests.test_preprocessing",
       "name": "test_other_operating_regimes_are_not_silently_accepted",
-      "seconds": 0.02,
+      "seconds": 0.034,
       "status": "passed"
     }
   ]

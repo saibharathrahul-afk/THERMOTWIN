@@ -137,10 +137,17 @@ def run(raw: Path, output: Path, processed: Path) -> dict:
         sensor: {"nunique": int(fit[sensor].nunique()), "std_population": float(fit[sensor].std(ddof=0))}
         for sensor in SENSORS
     }
+    # Generic Dataset.manifest also offers sensor descriptive statistics. Exclude
+    # these from full-split reports so held-out sensors do not become EDA inputs.
+    quality = {
+        split: {key: value for key, value in dataset.manifest().items()
+                if key not in ("sensor_summary", "constant_sensors")}
+        for split, dataset in (("train", train), ("test", test))
+    }
     summary = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "notice": "Research prototype; not certified aircraft maintenance software",
-        "acquisition": acquisition, "train": train.manifest(), "test": test.manifest(),
+        "acquisition": acquisition, "train": quality["train"], "test": quality["test"],
         "partition": partition.manifest(), "preprocessing": preprocessor.manifest(),
         "feature_rows": {split: len(frame) for split, frame in transformed.items()},
         "feature_count": len(transformed["train"].columns),
