@@ -19,3 +19,11 @@ Same observable model metadata as M0; exact ID/effort unknown, no model switch o
 Installed dependencies into project .venv after sandbox network denial; imports and pip check passed. NASA-linked archive request failed with HTTP 403 after network escalation; no fallback dataset silently substituted. 34 fixture tests passed; actual FD001 import and predictive benchmarks remain pending. Captured resolved dependencies in requirements-dev.lock.txt.
 
 Local Git initially could not write index under sandbox .git read-only access. Elevated commit then hit Windows sandbox/user ownership mismatch. Resolved with command-scoped safe.directory for this workspace only; no global Git trust settings changed. M0 commit: 9d88cd7. No remote created or push performed.
+
+## 2026-12-05 — Day 1 of revised 15-day solo build
+
+Continued existing code. Runtime identifies Codex/GPT-6 family; exact selected model ID and reasoning setting remain unobservable/unknown. No model switches, effort changes or subagents used. Do not infer settings from task difficulty.
+
+Tools: PowerShell/Git/Python audit, official-source browsing and Zenodo API metadata, approved downloads, apply_patch, Pytest, NumPy/Pandas/Scikit-learn preprocessing and Matplotlib for EDA. Applied plugin-management skill to discover GitHub integration after gh CLI was absent; connection not assumed. Git's existing credential manager separately confirmed the correct account without exposing credentials.
+
+Completed acquisition integrity, strict FD001 validation, endpoint-label structural verification and engine-disjoint fit-only causal preprocessing. 59 tests passed including real files and perturbation checks. No predictive model or accuracy claim. See experiment log and Day 1 evidence for measurements and final publication status.

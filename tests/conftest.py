@@ -3,6 +3,20 @@
 import pytest
 
 
+def pytest_addoption(parser):
+    parser.addoption("--fd001-root", help="Optional real FD001 directory for local integration checks")
+
+
+@pytest.fixture
+def fd001_root(request):
+    from pathlib import Path
+
+    value = request.config.getoption("--fd001-root")
+    if value is None:
+        pytest.skip("Real-data checks require --fd001-root; NASA files are not distributed with tests")
+    return Path(value)
+
+
 @pytest.fixture
 def telemetry_file(tmp_path):
     path = tmp_path / "synthetic_train.txt"

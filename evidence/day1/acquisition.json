@@ -1,0 +1,32 @@
+{
+  "record_url": "https://zenodo.org/records/15346912",
+  "metadata_url": "https://zenodo.org/api/records/15346912",
+  "requested_url": "https://zenodo.org/api/records/15346912/files/CMAPSSData.zip/content",
+  "final_url": "https://zenodo.org/api/records/15346912/files/CMAPSSData.zip/content",
+  "retrieved_at": "2026-12-05T15:58:02.224475+00:00",
+  "license_from_record": "cc-by-4.0",
+  "metadata_sha256": "053e40a3b64392ee7097ce49cfa91c465f6e3b911dbc6f846ed65d797b03ef0e",
+  "bytes": 12425978,
+  "md5": "79a22f36e80606c69d0e9e4da5bb2b7a",
+  "sha256": "74bef434a34db25c7bf72e668ea4cd52afe5f2cf8e44367c55a82bfd91a5a34f",
+  "zip_crc": "passed",
+  "files": {
+    "train_FD001.txt": {
+      "bytes": 3515356,
+      "sha256": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8"
+    },
+    "test_FD001.txt": {
+      "bytes": 2228855,
+      "sha256": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851"
+    },
+    "RUL_FD001.txt": {
+      "bytes": 429,
+      "sha256": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca"
+    },
+    "readme.txt": {
+      "bytes": 2442,
+      "sha256": "4f5270554b775c67e73aff383c5436fd329d6e4cc3d3a116913276fae511269b"
+    }
+  },
+  "verification_limit": "MD5 matches repository metadata; not a cryptographic source signature"
+}
