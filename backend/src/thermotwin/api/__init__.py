@@ -1,0 +1,1 @@
+"""Typed service interface (planned)."""
