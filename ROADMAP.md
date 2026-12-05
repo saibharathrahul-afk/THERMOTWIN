@@ -5,7 +5,7 @@ Planning budget: 30 working calendar days, roughly 2–4 focused hours/day. Date
 | Milestone | Budget | Deliverable and exit gate | Status |
 |---|---:|---|---|
 | M0: foundation | Days 1–2 | Audit, source checks, requirements, architecture, acceptance criteria, local Git and evidence | Documents established; external verification pending |
-| M1: dataset engine | Days 3–5 | Strict C-MAPSS reader, provenance manifest, engine partitioning, data quality summary; real FD001 import and leakage tests | Next |
+| M1: dataset engine | Days 3–5 | Strict C-MAPSS reader, provenance manifest, engine partitioning, data quality summary; real FD001 import and leakage tests | Core implemented; 34 fixture tests pass; actual FD001 import blocked by HTTP 403 |
 | M2: physics | Days 6–9 | Component equations then separate-flow turbofan scenario; independent reference and energy-balance checks | Planned; architecture checkpoint before full solver |
 | M3: telemetry twin | Days 10–12 | Cycle replay, causal normalized indicators, seeded scenarios, SQLite run metadata | Planned |
 | M4: predictive baseline | Days 13–17 | Constant/age, ridge and random forest comparison; frozen fit/tune/calibration IDs; raw endpoint RMSE/MAE/score | Planned |

@@ -8,7 +8,7 @@ Research prototype for historical telemetry replay, degradation analysis and rem
 
 ## Current state
 
-Phase 0 establishes scope, requirements, architecture, validation gates and evidence records. No trained model, validated turbofan solver, dashboard or deployed release exists yet. Implementation progress is tracked in [ROADMAP.md](ROADMAP.md).
+Phase 0 engineering foundation is complete, with external competition verification pending. M1 now provides a strict local telemetry reader, provenance/quality manifests, training RUL targets, deterministic engine partitions and CLI. Its 34 tests use synthetic fixtures; the NASA-linked archive returned HTTP 403, so real FD001 validation remains pending. No trained model, validated turbofan solver, dashboard or deployed release exists yet. Implementation progress is tracked in [ROADMAP.md](ROADMAP.md).
 
 Planned stack: Python 3.11, FastAPI, NumPy, Pandas, Scikit-learn, SQLite; React/TypeScript and Plotly; Pytest; Docker Compose. No paid API is required at runtime.
 
@@ -16,9 +16,20 @@ Planned stack: Python 3.11, FastAPI, NumPy, Pandas, Scikit-learn, SQLite; React/
 
 ```powershell
 python -m venv .venv
-.venv\Scripts\python -m pip install -e ".[dev]"
+.venv\Scripts\python -m pip install -r requirements-dev.lock.txt
+.venv\Scripts\python -m pip install --no-deps -e .
 .venv\Scripts\python -m pytest
 ```
+
+The lock records the working Python 3.11 Windows environment; Linux/container verification is pending. For dependency updates, resolve from `pyproject.toml` in an isolated environment and rerun checks.
+
+Validate locally acquired telemetry (does not read official test RUL labels):
+
+```powershell
+.venv\Scripts\python -m thermotwin.data data/raw/train_FD001.txt --subset FD001 --split train --partition --output data/processed/fd001-manifest.json
+```
+
+The input file must already exist. The CLI refuses to overwrite an existing manifest. Source URL/acquisition time can be supplied with `--source-url`/`--acquired-at`; missing metadata is recorded as unknown. Quality summaries describe the file and must not be used as test-informed feature selection. Training partitions reserve 20% of engines each for tuning/calibration, with seed 17; exact IDs and file hash are recorded.
 
 Dataset downloads and model artifacts remain outside version control. Consult [the dataset card](docs/DATASET_CARD.md) before acquiring data. An accessible catalog entry is not proof of a successful archive download.
 

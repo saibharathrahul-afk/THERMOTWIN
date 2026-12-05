@@ -11,3 +11,11 @@ Tools actually used: PowerShell workspace/environment audit, Git local initializ
 Decisions: FD001-first, offline baseline models, separate educational physics and telemetry, empirical uncertainty with engine separation. Outputs: root project docs, requirements/architecture/validation docs, source verification, roadmap and evidence templates. Scientific claims and unverified competition details explicitly limited.
 
 Validation: audit found host NumPy/SciPy incompatibility; no benchmark attempted. See EXPERIMENT_LOG.md. Future entries must state real commands/results and observable settings only.
+
+## 2026-12-05 — M1 local dataset foundation
+
+Same observable model metadata as M0; exact ID/effort unknown, no model switch or subagent. Implemented parser, manifests, target builder, partitioner and CLI with NumPy/Pandas. Added tests for input failures, namespace separation, partition reproducibility/disjointness, training-only target construction and CLI no-overwrite behavior. Used PowerShell/Python, apply_patch, Pytest, pip and local Git.
+
+Installed dependencies into project .venv after sandbox network denial; imports and pip check passed. NASA-linked archive request failed with HTTP 403 after network escalation; no fallback dataset silently substituted. 34 fixture tests passed; actual FD001 import and predictive benchmarks remain pending. Captured resolved dependencies in requirements-dev.lock.txt.
+
+Local Git initially could not write index under sandbox .git read-only access. Elevated commit then hit Windows sandbox/user ownership mismatch. Resolved with command-scoped safe.directory for this workspace only; no global Git trust settings changed. M0 commit: 9d88cd7. No remote created or push performed.

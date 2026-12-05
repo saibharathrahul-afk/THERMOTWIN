@@ -25,3 +25,7 @@ NASA source catalog and PCoE degradation archive link verified; actual download 
 Phase 0 engineering foundation is complete. External verification items remain pending and block claiming competition compliance, not local development. No tests, trained models, solver validation, public repository or deployment are implied by documentation creation.
 
 Proceed with M1 strict data ingestion and partitioning. Pause before the full turbofan solver to review ADR-002 station/shaft/nozzle assumptions, and before uncertainty implementation to review ADR-003 sampling. Public target is saibharathrahul-afk/THERMOTWIN; explicit owner approval required before creating/pushing it.
+
+## Subsequent M1 progress
+
+M0 committed locally as 9d88cd7. Implemented local reader, manifests, training targets, engine partitions and CLI. Isolated dependency install/import and pip check pass. Pytest: 34 synthetic-fixture tests passed in 6.14s. Actual PCoE archive request returned HTTP 403; real-data gate remains open. M1 is partial and no benchmark is claimed. See evidence/EXPERIMENT_LOG.md for failures and verification details.

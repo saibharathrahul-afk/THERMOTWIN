@@ -1,6 +1,6 @@
 # Dataset card
 
-Status: source discovery verified 2026-12-05 (Asia/Kolkata); local archive acquisition and inspection pending at Phase 0.
+Status: source discovery verified 2026-12-05 (Asia/Kolkata); local archive acquisition and inspection pending. Actual HTTP download of the NASA-linked PCoE archive returned 403 after retry with approved network access. No dataset bytes were saved. Local-file ingestion is implemented and fixture-tested; this is not a verified FD001 import.
 
 ## Primary sources
 
@@ -19,6 +19,8 @@ Only training engines are partitioned into fit/tuning/calibration groups. Offici
 ## Acquisition policy
 
 Keep raw files ignored by Git; record requested/final source URL, retrieval timestamp, archive and file SHA-256, byte size and archive member names. SHA-256 measured locally provides identity, not authentication against an independent trusted checksum. Do not silently substitute a third-party mirror. Never extract arbitrary paths from archives; allowlist expected members and bound uncompressed sizes.
+
+The current local reader computes file SHA-256 and byte count from exactly the bytes parsed, records supplied source/acquisition metadata or null, and stamps ingestion separately. Acquisition/extraction automation is not implemented. The manifest contains descriptive sensor summaries, not learned preprocessing; do not use official test summaries to select features. File source metadata is caller-supplied and is not independently authenticated by the parser.
 
 ## Limitations
 

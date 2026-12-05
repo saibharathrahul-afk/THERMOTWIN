@@ -10,5 +10,7 @@
 - Correlated time-series samples break naive random-row validation. Even engine-disjoint results do not guarantee generalization under real-world domain shift.
 - Dataset license is unspecified in the NASA catalog; raw-data redistribution is not approved.
 - Host Python has an incompatible NumPy/SciPy combination. Use an isolated environment; do not repair global packages.
+- The project .venv now passes dependency checks and imports; requirements-dev.lock.txt records resolved versions. Cross-platform/container reproduction is still pending.
+- Dataset reader and partitions pass 34 synthetic tests; real NASA file validation remains blocked by archive HTTP 403. No preprocessing leakage tests for learned transforms exist yet because those transforms are not implemented.
 - Official workshop rules, exact eight lifecycle names, eligibility, deadlines and supplied judging rubric need verification. The public event page mentions working professionals; student participation is unresolved.
 - Public repository, CI, UI, container release and deployed URL are not yet delivered. Publication requires owner approval.
