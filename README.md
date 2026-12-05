@@ -8,7 +8,7 @@ Research prototype for historical telemetry replay, degradation analysis and rem
 
 ## Current state
 
-Phase 0 engineering foundation is complete, with external competition verification pending. M1 now provides a strict local telemetry reader, provenance/quality manifests, training RUL targets, deterministic engine partitions and CLI. Its 34 tests use synthetic fixtures; the NASA-linked archive returned HTTP 403, so real FD001 validation remains pending. No trained model, validated turbofan solver, dashboard or deployed release exists yet. Implementation progress is tracked in [ROADMAP.md](ROADMAP.md).
+**Day 1 of 15: dataset acceptance passed.** Existing work is preserved and extended with verified FD001 acquisition, provenance/quality checks, training RUL validation, engine-disjoint partitions, fit-only causal preprocessing and sensor EDA. All 61 tests pass, including real-data and analysis integration tests. No trained RUL model, validated turbofan solver, dashboard or deployed application exists yet. [Day 1 report](docs/DAY_1_REPORT.md) · [Sensor analysis](reports/day1/index.html) · [Roadmap](ROADMAP.md).
 
 Planned stack: Python 3.11, FastAPI, NumPy, Pandas, Scikit-learn, SQLite; React/TypeScript and Plotly; Pytest; Docker Compose. No paid API is required at runtime.
 
@@ -26,12 +26,22 @@ The lock records the working Python 3.11 Windows environment; Linux/container ve
 Validate locally acquired telemetry (does not read official test RUL labels):
 
 ```powershell
-.venv\Scripts\python -m thermotwin.data data/raw/train_FD001.txt --subset FD001 --split train --partition --output data/processed/fd001-manifest.json
+.venv\Scripts\python -m thermotwin.data data/raw/cmapss/FD001/train_FD001.txt --subset FD001 --split train --partition --output data/processed/fd001-manifest.json
 ```
 
 The input file must already exist. The CLI refuses to overwrite an existing manifest. Source URL/acquisition time can be supplied with `--source-url`/`--acquired-at`; missing metadata is recorded as unknown. Quality summaries describe the file and must not be used as test-informed feature selection. Training partitions reserve 20% of engines each for tuning/calibration, with seed 17; exact IDs and file hash are recorded.
 
-Dataset downloads and model artifacts remain outside version control. Consult [the dataset card](docs/DATASET_CARD.md) before acquiring data. An accessible catalog entry is not proof of a successful archive download.
+Dataset downloads and feature/model artifacts remain outside Git. Consult [the dataset card](docs/DATASET_CARD.md) for attribution, license scope and hashes. Reproduce acquisition and analysis:
+
+```powershell
+.venv\Scripts\python -m thermotwin.data.acquisition data/raw/cmapss
+.venv\Scripts\python -m thermotwin.data.day1 --raw data/raw/cmapss --output reports/day1-reproduced --processed data/processed/day1-reproduced
+.venv\Scripts\python -m pytest tests -q --fd001-root=data/raw/cmapss/FD001
+```
+
+Commands refuse existing output directories. Open the generated index.html locally; it is a static research report, not the application dashboard. Fixture tests need no NASA files; real-data tests are skipped unless explicitly given `--fd001-root`. Test endpoint labels were structurally verified only, with no predictive evaluation.
+
+![FD001 fit-engine overview](reports/day1/overview.png)
 
 ## Engineering plan
 
@@ -47,4 +57,4 @@ Dataset downloads and model artifacts remain outside version control. Consult [t
 
 Build with Codex — GeeksforGeeks × OpenAI. The supplied judging weights and eight-stage evidence requirement remain pending verification against official workshop rules. See [competition verification](docs/COMPETITION_VERIFICATION.md).
 
-Proposed public repository: https://github.com/saibharathrahul-afk/THERMOTWIN. **Not created or published; owner approval required.** No existing repositories will be modified.
+Public repository: https://github.com/saibharathrahul-afk/THERMOTWIN. Created with owner authorization in the Day 1 instruction; earlier local history preserved. Raw data and credentials are excluded. Publication does not certify the application or establish competition eligibility.

@@ -9,3 +9,7 @@ Policy for future sessions: when model controls/metadata are available, use ligh
 ## Predictive models
 
 No predictive model selected. Candidate sequence: constant → age/fleet reference → ridge → random forest. Compare on identical engine-disjoint validation endpoints with RMSE/MAE, runtime and interpretability. Calibrate only after model/hyperparameter selection; evaluate official test once the protocol is frozen. Neural models are deferred unless evidence justifies added complexity.
+
+## Day 1 update
+
+No predictive model trained/selected. Preprocessing uses only 60 seed-17 fit engines: six exact constants removed; low-variation sensor 06 retained under a declared exact rule. No tuning/test metric influenced that choice. The 45-feature baseline remains provisional for Day 2 comparison. Coding-agent exact model ID/effort is unavailable; no switch or subagent used. Runtime identifies Codex/GPT-6 family only. This is an evidence gap, not a claim of a particular effort setting or lightweight model.

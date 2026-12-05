@@ -28,4 +28,6 @@ Proceed with M1 strict data ingestion and partitioning. Pause before the full tu
 
 ## Subsequent M1 progress
 
+Historical checkpoint below is superseded by Day 1: actual FD001 acquired from licensed Zenodo deposit and validated; M1's real-data gate now passes. See DAY_1_REPORT.md. Earlier failures are preserved rather than erased.
+
 M0 committed locally as 9d88cd7. Implemented local reader, manifests, training targets, engine partitions and CLI. Isolated dependency install/import and pip check pass. Pytest: 34 synthetic-fixture tests passed in 6.14s. Actual PCoE archive request returned HTTP 403; real-data gate remains open. M1 is partial and no benchmark is claimed. See evidence/EXPERIMENT_LOG.md for failures and verification details.

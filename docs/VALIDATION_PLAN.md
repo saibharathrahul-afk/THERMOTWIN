@@ -1,5 +1,7 @@
 # Validation plan
 
+Day 1 execution: acquisition, file hashes, schema, label alignment, engine partitions, causal preprocessing and full EDA reproduction are now checked by 61 passing tests. See DAY_1_REPORT.md and evidence/day1/test_results.json. The model/physics/application gates below remain future work.
+
 ## Data and leakage
 
 Unit tests: whitespace parsing, schema width, nonfinite values, integer/positive identities, duplicates, missing cycles, ordering, training RUL at first/final cycles, and engine-disjoint partition coverage. Fixture data is tiny and synthetic, never reported as NASA benchmark evidence.

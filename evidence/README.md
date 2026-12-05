@@ -9,3 +9,5 @@ Developer: P Sai Bharath. Project: THERMOTWIN. Solo participation. All dates use
 - Local Git history: genuine milestone commits; no fabricated backdated activity.
 
 Retain command outputs/test summaries and benchmark configs as work occurs. Do not claim screenshots, conversations, interviews, tests, model settings or deployment evidence that was not captured. This pack is incomplete until implemented milestones and official lifecycle verification are attached.
+
+Day 1: [acquisition](day1/acquisition.json), [tests](day1/test_results.json), [analysis and figures](../reports/day1/index.html), [completion report](../docs/DAY_1_REPORT.md), [publication receipt](day1/PUBLICATION.md). Official lifecycle mapping remains pending independently of completed data engineering.

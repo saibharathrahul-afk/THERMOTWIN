@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>THERMOTWIN — Day 1</title>
+<style>body{font:17px system-ui;max-width:1100px;margin:40px auto;padding:0 24px;color:#173340;background:#f6f9fa}
+img{width:100%;background:white;margin:12px 0 30px}p{line-height:1.55}a{color:#126c91}</style>
+<h1>THERMOTWIN — FD001 / Day 1</h1><p>Research prototype. Not certified aircraft maintenance software.</p>
+<p>Verified 20,631 training rows and 13,096 test rows, 100 engines each. Missing/nonfinite observations: zero.
+Train/test namespaces are separate. Endpoint labels were checked structurally; no prediction errors were examined.</p>
+<p>Preprocessing uses 60 fit engines; tuning and calibration reserve 20 each. Six exact-constant sensors removed;
+15 retained channels yield 45 causal features. Sensor 06 is low variation and is retained under this rule.</p>
+<p>All plots below use fit engines only. Late-cycle cohorts shrink as engines fail; pooled correlations are descriptive.
+Observed sensor bands are not RUL prediction intervals. Physical sensor units remain unverified.</p>
+<h2>Fit-engine overview</h2><img alt="Fit engine lifetime histogram and sensor distinct-value counts" src="overview.png">
+<h2>Retrospective sensor trends</h2><img alt="Four sensor means and observed ranges by operating cycle" src="sensor_trends.png">
+<h2>Sensor correlation</h2><img alt="Fit-only Spearman correlation matrix" src="correlation.png">
+<p>Source: <a href="https://zenodo.org/records/15346912">NASA PCoE via Zenodo 15346912</a>, CC BY 4.0.
+Derived analysis by P Sai Bharath / THERMOTWIN. Raw bytes unchanged; features and figures are project-generated.</p>
+<p><a href="analysis.json">Download provenance, partitions and analysis JSON</a></p></html>

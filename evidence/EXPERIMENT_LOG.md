@@ -43,3 +43,15 @@ Verified 20,631 train / 13,096 test rows, 100 engines per split, no missing/nonf
 Implemented fit-only exact-constant selection, StandardScaler, trailing mean/difference features and partition validation. Seed 17 yields 60/20/20 engines; fit-only filtering retains 15 sensors/45 features. Matplotlib installed only in .venv and resolved dependency snapshot refreshed. pip check passes.
 
 Validation progression: 57 fixture tests passed in 6.34s. First real-data invocation with a space-separated custom option failed during pytest option discovery; corrected invocation explicitly selects tests and uses --fd001-root=... . Command `.venv\Scripts\python -m pytest tests -q --fd001-root=data/raw/cmapss/FD001`: **59 passed in 7.65s**. Includes pinned real-file hashes, endpoint alignment and finite features, future/other-engine perturbation and fit-statistic leakage tests. No prediction metric is claimed.
+
+## DAY1-EDA — analysis and final tests
+
+Analysis command validates extracted bytes against both manifest and checksum-pinned ZIP. Exports ignored local features/targets, records versions/state/hashes, generates three fit-only Matplotlib PNGs and HTML/JSON. First run succeeded in 8.28s with a denied global-profile font-cache warning. Moved cache into workspace artifacts and regenerated in 6.428s without warning; final generated files refreshed into reports/day1/. No raw/feature CSV in Git. Visually inspected all PNGs: readable titles/axes/attribution, no clipping, caveats visible.
+
+Final `.venv\Scripts\python -m pytest tests -q --fd001-root=data/raw/cmapss/FD001 --junitxml=artifacts/day1-tests.xml`: **61 passed in 13.35s**, no skips. Includes real-file full analysis reproduction; regenerated CSV hashes match retained analysis. Actual JUnit cases summarized in evidence/day1/test_results.json. No Day 2 model or physics code implemented.
+
+Artifact checks: an inline PowerShell/Python check exited 1 without diagnostics; replaced it with scripts/check_day1_artifacts.py. The script passed: 20 Markdown files, zero missing local links, report source/figure hashes match current files, HTML assets exist, TOML parses. git diff --check passed; pip check passed again after Matplotlib install. git check-ignore confirms raw data, derived feature CSVs and font cache are excluded; git ls-files data/artifacts lists only .gitkeep files.
+
+## DAY1-PUBLISH — completed steps
+
+Created public saibharathrahul-afk/THERMOTWIN after authenticated account check; API confirmed newly created, empty repository. Configured origin for this target and successfully pushed main with preserved 9d88cd7/e48b9ec and data milestone 0b9f63e. No existing repository modified. Final report/evidence commit IDs and remote verification follow in evidence/day1/PUBLICATION.md after actual publication.

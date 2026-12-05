@@ -14,3 +14,5 @@ Official eight-stage names/order: **pending workshop-resource verification**. Ow
 | 8 | Pending (owner reports Automate) | No automation/release evidence yet | Pending |
 
 Unmapped engineering evidence: requirements, architecture decisions, source audit, validation plan, roadmap and real local history. These are project artifacts, not proof of official stage completion. Final mapping needs exact names, official resource URL/title/date and artifact/commit references for every stage.
+
+Day 1 adds verified acquisition, provenance hashes, strict real-data checks, engine-disjoint causal preprocessing, fit-only EDA, 61 passing tests and authorized GitHub publication. Evidence: docs/DAY_1_REPORT.md, evidence/day1/, reports/day1/ and actual commits. These remain unmapped until official names are verified; no lifecycle-completion claim inferred.
